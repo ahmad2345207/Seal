@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="extract_audio">حفظ كملف صوت</string>
+    <string name="app_name">Media Box</string>
     <string name="create_thumbnail">تنزيل الصورة المصغرة</string>
     <string name="download_settings_desc">عام، التنسيق، أمر مخصص</string>
     <string name="url_empty">لا يمكن أن يكون الحقل فارغاً</string>
     <string name="extract_audio_summary">قم بتنزيل الصوت وحفظه بدلاً من الفيديو</string>
-    <string name="create_thumbnail_summary">تنزيل الصورة المصغرة للفيديو كملف</string>
+    <string name="create_thumbnail_summary">تنزيل الصورة المصغرة للفيديو كملف</string>ml
     <string name="fetching_info">جارٍ جلب معلومات الفيديو…</string>
     <string name="download_success_msg">اكتمل التحميل</string>
     <string name="general_settings">عام</string>
